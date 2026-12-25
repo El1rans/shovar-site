@@ -35,7 +35,7 @@
 <h2>Apple Wallet</h2>
 <p>הכרטיס ל-Wallet נבנה במכשיר. כדי ש-Apple תקבל אותו צריך לחתום עליו, ולכן האפליקציה שולחת לשירות שלנו, שפועל אצל Cloudflare, טביעת אצבע דיגיטלית של 32 בתים. אי אפשר ללמוד ממנה את השם, הקוד או היתרה. השירות גם מקבל מ-Apple אישור שהבקשה הגיעה מ-Shovar. כמו בכל חיבור לאינטרנט, כתובת הרשת של המכשיר גלויה לשירות בזמן הבקשה, והיא משמשת רק להגבלת מספר הבקשות. אנחנו לא שומרים אף אחד מהפרטים האלה.</p>
 <h2>בדיקת יתרה באתר של חברת הכרטיס</h2>
-<p>כשבוחרים לבדוק יתרה, האפליקציה פותחת את האתר של חברת הכרטיס וממלאת בו את מספר הכרטיס. מה שנשלח לאתר כפוף למדיניות הפרטיות של אותה חברה. מה שהאתר שומר בזמן הבדיקה, כמו עוגיות, נמחק מהאפליקציה כשסוגרים את המסך.</p>
+<p>כשבוחרים לבדוק יתרה, האפליקציה מעתיקה את מספר הכרטיס ללוח של המכשיר לשתי דקות, ופותחת את האתר של חברת הכרטיס בדפדפן. האפליקציה לא שולחת לאתר את המספר ולא רואה מה קורה בו. מה שאתם מזינים באתר כפוף למדיניות הפרטיות של אותה חברה. את היתרה אתם מקלידים באפליקציה.</p>
 <h2>מצלמה ותמונות</h2>
 <p>התמונה של הכרטיס נקראת במכשיר בלבד. היא לא נשמרת ולא נשלחת.</p>
 <h2>התראות</h2>
@@ -60,7 +60,7 @@
 <h2>Apple Wallet</h2>
 <p>The pass for Wallet is made on your device. Apple requires a signature on it, so the app sends our service, which runs on Cloudflare, a 32-byte digital fingerprint of the pass. The name, code and balance can't be learned from it. The service also receives Apple's confirmation that the request comes from Shovar. As with any internet connection, the service can see the device's network address during a request, and uses it only to limit the number of requests. We keep none of these.</p>
 <h2>Checking a balance on a card company's site</h2>
-<p>When you choose to check a balance, the app opens the card company's site and fills in the card number. What is sent to that site is covered by that company's privacy policy. Anything the site stores during the check, such as cookies, is removed from the app when you close the screen.</p>
+<p>When you choose to check a balance, the app copies the card number to the device's clipboard for two minutes and opens the card company's site in your browser. The app doesn't send the number to the site and can't see what happens there. What you enter on the site is covered by that company's privacy policy. You type the balance into the app yourself.</p>
 <h2>Camera and photos</h2>
 <p>The picture of a card is read on your device only. It is not saved or sent.</p>
 <h2>Notifications</h2>
